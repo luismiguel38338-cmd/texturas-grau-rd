@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://texturas-grau-rd.vercel.app/sitemap.xml

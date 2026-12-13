@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Texturas Grau RD — Skins de motos y personajes para Projeto Grau 2 | LM Produce</title>
+<meta name="description" content="Descarga texturas y skins gratis para Projeto Grau 2: diseños de motos y personajes de la comunidad dominicana LM Produce. Aprende a instalar archivos .pg2moto y .pg2personagem paso a paso.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://texturas-grau-rd.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Texturas Grau RD — LM Produce">
+<meta property="og:description" content="Texturas de motos y personajes para Projeto Grau 2, hechas por la comunidad dominicana.">
+<meta property="og:image" content="https://texturas-grau-rd.vercel.app/og-image.png">
+<meta property="og:url" content="https://texturas-grau-rd.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="iconos/apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#080808">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Texturas Grau RD — LM Produce","url":"https://texturas-grau-rd.vercel.app/","inLanguage":"es","description":"Texturas y skins de motos y personajes para Projeto Grau 2, de la comunidad dominicana LM Produce.","publisher":{"@type":"Organization","name":"LM Produce"}}
+</script>
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:#080808;color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:#ff4655}img{max-width:100%}
+header{position:sticky;top:0;z-index:50;background:rgba(8,8,8,.94);border-bottom:2px solid #e60018;padding:10px 14px;display:flex;align-items:center;gap:10px}
+header img{width:42px;height:42px;border-radius:10px}
+header b{font-size:17px;letter-spacing:.5px}header b span{color:#ff2438}
+header nav{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+header nav a{color:#fff;text-decoration:none;font-size:13px;padding:7px 10px;border:1px solid #333;border-radius:99px}
+.btn{background:#e60018;color:#fff;border:0;border-radius:99px;padding:11px 20px;font-weight:800;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.ghost{background:#161616;border:1px solid #444}
+.hero{text-align:center;padding:52px 18px 34px;background:radial-gradient(600px 300px at 50% 0,#5c000c,#080808)}
+.hero h1{font-size:clamp(34px,9vw,64px);line-height:1.02}.hero h1 span{color:#ff2438}
+.hero p{color:#ccc;max-width:560px;margin:14px auto 20px}
+.moto-hero{font-size:64px;display:inline-block;animation:caballito 2.6s ease-in-out infinite}
+@keyframes caballito{0%,100%{transform:rotate(0) translateY(0)}50%{transform:rotate(-16deg) translateY(-12px)}}
+.marquesina{overflow:hidden;background:#e60018;padding:8px 0;font-weight:900;white-space:nowrap}
+.marquesina div{display:inline-block;animation:marq 55s linear infinite}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+section{max-width:1080px;margin:auto;padding:38px 16px}
+h2{font-size:28px;margin-bottom:6px}h2 span{color:#ff2438}.sub{color:#aaa;margin-bottom:18px}
+.buscador{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.buscador input{flex:1;min-width:180px;padding:12px;border-radius:12px;border:1px solid #333;background:#111;color:#fff}
+.chip{padding:10px 16px;border-radius:99px;border:1px solid #444;background:#111;color:#fff;cursor:pointer;font-weight:700}
+.chip.on{background:#e60018;border-color:#e60018}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+.card{background:#111;border:1px solid #262626;border-radius:16px;overflow:hidden}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.card .c{padding:12px}.card h3{font-size:16px}.card p{color:#999;font-size:13px;margin:5px 0 10px}
+.card .row{display:flex;gap:7px}.card .btn{padding:9px 13px;font-size:13px}
+.fav{background:#1c1c1c;border:1px solid #444;color:#fff;border-radius:99px;padding:8px 12px;cursor:pointer}
+.fav.on{color:#ffcf3f;border-color:#ffcf3f}
+.pasos{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.paso{background:#111;border:1px solid #262626;border-radius:16px;padding:18px}
+.paso b.n{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#e60018;font-size:19px;margin-bottom:10px}
+.paso p{color:#bbb;font-size:14px;margin-top:6px}
+form.panel,.panel{background:#111;border:1px solid #262626;border-radius:16px;padding:20px;display:grid;gap:11px;max-width:560px}
+input,select,textarea{padding:12px;border-radius:11px;border:1px solid #333;background:#0b0b0b;color:#fff;width:100%}
+details{background:#111;border:1px solid #262626;border-radius:13px;padding:15px;margin-bottom:10px}
+details p{color:#bbb;margin-top:8px;font-size:14px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.82);display:none;place-items:center;z-index:90;padding:16px}
+.modal.abierto{display:grid}
+.modal .box{background:#111;border:1px solid #333;border-radius:18px;max-width:440px;width:100%;padding:22px;max-height:92vh;overflow:auto}
+.modal img{border-radius:13px;width:100%}
+.cerrar{float:right;background:none;border:0;color:#fff;font-size:24px;cursor:pointer}
+.tabs{display:flex;gap:8px;margin-bottom:14px}
+footer{position:relative;overflow:hidden;background:linear-gradient(#0d0d0d,#1a0004);border-top:2px solid #e60018;padding:44px 16px 26px;text-align:center;margin-top:20px}
+.pista{position:absolute;left:0;right:0;bottom:64px;height:3px;background:repeating-linear-gradient(90deg,#fff 0 34px,transparent 34px 64px);opacity:.55;animation:pista 1.1s linear infinite}
+@keyframes pista{to{background-position-x:-64px}}
+.moto-footer{position:absolute;bottom:66px;left:-90px;font-size:52px;animation:recorre 11s linear infinite;filter:drop-shadow(0 6px 8px #000)}
+@keyframes recorre{0%{left:-90px;transform:scaleX(-1)}48%{transform:scaleX(-1) rotate(-10deg)}50%{left:calc(100% + 10px);transform:scaleX(1)}98%{transform:scaleX(1) rotate(-10deg)}100%{left:-90px;transform:scaleX(-1)}}
+footer .logo{font-size:26px;font-weight:900}footer .logo span{color:#ff2438}
+footer nav{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:14px 0 74px}
+footer nav a{color:#ddd;text-decoration:none;font-size:14px}
+footer small{color:#888;display:block}
+#estadoAuth{font-size:13px;color:#9be29b}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+ <img src="iconos/icono-192.png" alt="Icono moto Texturas Grau RD">
+ <b>TEXTURAS <span>GRAU RD</span></b>
+ <nav>
+  <a href="#catalogo">Catálogo</a><a href="#instalar">Instalar</a><a href="#novedades">Novedades</a>
+  <a href="#perfil">Mi perfil</a>
+  <button class="chip" id="btnAuth" onclick="abrirAuth()">Iniciar sesión</button>
+ </nav>
+</header>
+
+<div class="hero">
+ <div class="moto-hero" aria-hidden="true">🏍️</div>
+ <h1>Texturas para tu moto<br>y tu <span>personaje</span></h1>
+ <p>Diseños gratis de la comunidad dominicana para <b>Projeto Grau 2</b>, actualizados por LM Produce. Descarga, importa al juego y sal a hacer caballitos con estilo propio.</p>
+ <a class="btn" href="#catalogo">Ver texturas</a>
+ <a class="btn ghost" href="#publicar">Publicar la mía</a>
+</div>
+<div class="marquesina"><div>🏍️ TEXTURAS GRAU RD · LM PRODUCE · MOTOS · PERSONAJES · DISEÑOS DE LA COMUNIDAD · REPÚBLICA DOMINICANA · 🏍️ TEXTURAS GRAU RD · LM PRODUCE · MOTOS · PERSONAJES · DISEÑOS DE LA COMUNIDAD · REPÚBLICA DOMINICANA ·&nbsp;</div></div>
+
+<section id="catalogo">
+ <h2>Catálogo de <span>texturas</span></h2>
+ <p class="sub">Busca, filtra por moto o personaje, guarda tus favoritas con ★ y descarga el diseño.</p>
+ <div class="buscador">
+  <input id="buscar" type="search" placeholder="Buscar textura…" oninput="pintar()">
+  <button class="chip on" data-f="todas" onclick="filtro(this)">Todas</button>
+  <button class="chip" data-f="moto" onclick="filtro(this)">🏍️ Motos</button>
+  <button class="chip" data-f="personaje" onclick="filtro(this)">🧑 Personajes</button>
+  <button class="chip" data-f="favoritas" onclick="filtro(this)">★ Favoritas</button>
+ </div>
+ <div class="grid" id="grid"></div>
+ <p class="sub" id="sinResultados" style="display:none;margin-top:14px">No hay texturas con ese filtro todavía.</p>
+</section>
+
+<section id="instalar">
+ <h2>Cómo <span>instalar</span> una textura</h2>
+ <p class="sub">El juego permite importar diseños de la comunidad. Así se hace, sin tocar el juego por dentro y sin riesgo para tu cuenta:</p>
+ <div class="pasos">
+  <div class="paso"><b class="n">1</b><b>Descarga el diseño</b><p>Elige una textura del catálogo y descárgala. Los archivos del juego son <b>.pg2moto</b> (motos) y <b>.pg2personagem</b> (personaje); también puedes usar la app oficial de skins del juego.</p></div>
+  <div class="paso"><b class="n">2</b><b>Compártelo con el juego</b><p>En tu teléfono abre el archivo descargado, toca Compartir y elige <b>Projeto Grau 2</b>. El juego debe estar instalado y actualizado.</p></div>
+  <div class="paso"><b class="n">3</b><b>Aplícalo en el taller</b><p>Dentro del juego ve al taller/personalización, sección de texturas, elige el diseño importado y aplícalo a tu moto o personaje.</p></div>
+  <div class="paso"><b class="n">4</b><b>Sal a rodar</b><p>Guarda el cambio y entra al mapa. Tu diseño se ve en tu moto; compártelo con tu equipo.</p></div>
+ </div>
+</section>
+
+<section id="novedades">
+ <h2>Mods y <span>novedades</span></h2>
+ <p class="sub">Actualizaciones del juego, guías de personalización permitida y diseños de la comunidad. Solo enlaces oficiales:</p>
+ <div class="pasos" id="listaNovedades"></div>
+ <p style="margin-top:16px">
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.TechGameGroup.ProjetoGrau" rel="noopener">Projeto Grau en Google Play</a>
+  <a class="btn ghost" href="https://play.google.com/store/apps/details?id=com.InsanityGroup.SkinsProjetoGrau2" rel="noopener">App oficial de skins</a>
+ </p>
+</section>
+
+<section id="perfil">
+ <h2>Mi <span>perfil</span></h2>
+ <p class="sub" id="estadoAuth">Sin sesión. Crea tu cuenta gratis para guardar favoritas y publicar diseños.</p>
+ <div class="panel">
+  <b id="nombrePerfil">Invitado</b>
+  <span id="correoPerfil" style="color:#aaa"></span>
+  <span id="conteoFav" style="color:#aaa"></span>
+  <button class="btn ghost" onclick="abrirAuth()">Crear cuenta / Iniciar sesión</button>
+  <button class="btn ghost" id="btnSalir" style="display:none" onclick="salir()">Cerrar sesión</button>
+ </div>
+</section>
+
+<section id="publicar">
+ <h2>Publica tu <span>textura</span></h2>
+ <p class="sub">¿Diseñaste una moto o un personaje? Envíala y LM Produce la revisa para subirla al catálogo.</p>
+ <form class="panel" onsubmit="return enviarTextura(event)">
+  <input id="pubNombre" required placeholder="Nombre de tu textura">
+  <select id="pubTipo"><option value="moto">🏍️ Moto</option><option value="personaje">🧑 Personaje</option></select>
+  <input id="pubAutor" placeholder="Tu nombre o apodo en el juego">
+  <textarea id="pubDesc" rows="3" placeholder="Cuéntanos el diseño (colores, estilo…)"></textarea>
+  <button class="btn" type="submit">Enviar por correo a LM Produce</button>
+  <small style="color:#888">Se abre tu correo con los datos listos; adjunta ahí la imagen o el archivo .pg2moto/.pg2personagem. Sin costo.</small>
+ </form>
+</section>
+
+<section id="faq">
+ <h2>Preguntas <span>frecuentes</span></h2>
+ <details><summary><b>¿Las texturas son gratis?</b></summary><p>Sí. Los diseños de esta página son de la comunidad y se descargan gratis.</p></details>
+ <details><summary><b>¿Esto modifica el juego o pone en riesgo mi cuenta?</b></summary><p>No. Solo usamos la importación de texturas que el propio juego permite. No ofrecemos dinero ilimitado ni ventajas: el juego es online y eso pondría tu cuenta en riesgo de baneo.</p></details>
+ <details><summary><b>¿Qué archivo uso, .pg2moto o .pg2personagem?</b></summary><p>.pg2moto es para la moto y .pg2personagem para la ropa del personaje. Se comparten con el juego y se aplican en personalización.</p></details>
+ <details><summary><b>¿Puedo publicar mi diseño?</b></summary><p>Sí, con el formulario de arriba. LM Produce lo revisa y lo añade al catálogo con tu nombre.</p></details>
+ <details><summary><b>¿La página se actualiza?</b></summary><p>Sí, LM Produce añade texturas y novedades de forma continua.</p></details>
+</section>
+
+<footer>
+ <div class="pista"></div><div class="moto-footer" aria-hidden="true">🏍️</div>
+ <div class="logo">LM <span>PRODUCE</span></div>
+ <nav>
+  <a href="#catalogo">Catálogo</a><a href="#instalar">Cómo instalar</a><a href="#novedades">Novedades</a>
+  <a href="#publicar">Publicar textura</a><a href="#faq">Preguntas</a>
+  <a href="https://lanzamientos-lm-produce.vercel.app" rel="noopener">Lanzamientos LM Produce</a>
+ </nav>
+ <small>Texturas Grau RD © 2026 LM Produce · República Dominicana 🇩🇴<br>
+ Página de la comunidad, sin afiliación con Insanity Group. Projeto Grau es marca de sus dueños.</small>
+</footer>
+
+<div class="modal" id="modalDetalle"><div class="box">
+ <button class="cerrar" onclick="cerrar('modalDetalle')">×</button>
+ <img id="detImg" alt="Textura"><h3 id="detNombre" style="margin:12px 0 4px"></h3>
+ <p id="detDesc" style="color:#aaa"></p><p id="detAutor" style="color:#777;font-size:13px;margin:8px 0 14px"></p>
+ <a class="btn" id="detDescargar" download>⬇ Descargar textura</a>
+</div></div>
+
+<div class="modal" id="modalAuth"><div class="box">
+ <button class="cerrar" onclick="cerrar('modalAuth')">×</button>
+ <h3 style="margin-bottom:12px">Cuenta LM Produce</h3>
+ <div class="tabs">
+  <button class="chip on" id="tabEntrar" onclick="tabAuth('entrar')">Iniciar sesión</button>
+  <button class="chip" id="tabCrear" onclick="tabAuth('crear')">Crear cuenta</button>
+ </div>
+ <form onsubmit="return authSubmit(event)" style="display:grid;gap:11px">
+  <input id="authNombre" placeholder="Tu nombre" style="display:none">
+  <input id="authCorreo" type="email" required placeholder="Correo electrónico">
+  <input id="authClave" type="password" required minlength="6" placeholder="Contraseña (mínimo 6)">
+  <button class="btn" id="authBtn" type="submit">Entrar</button>
+  <button class="btn ghost" type="button" onclick="recuperar()">Olvidé mi contraseña</button>
+  <p id="authMsg" style="color:#ffb3ba;font-size:14px"></p>
+  <small style="color:#888">Al crear tu cuenta te enviamos un correo de verificación. Servicio gratuito, sin tarjetas.</small>
+ </form>
+</div></div>
+
+<script src="datos.js"></script>
+<script src="firebase-config.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script>
+let filtroActual="todas";
+const favs=()=>JSON.parse(localStorage.getItem("grau-favs")||"[]");
+function filtro(b){document.querySelectorAll("[data-f]").forEach(x=>x.classList.remove("on"));b.classList.add("on");filtroActual=b.dataset.f;pintar()}
+function pintar(){
+ const q=(document.getElementById("buscar").value||"").toLowerCase(), f=favs();
+ const lista=window.CATALOGO.filter(t=>
+  (filtroActual==="todas"||t.tipo===filtroActual||(filtroActual==="favoritas"&&f.includes(t.id)))&&
+  (t.nombre+" "+t.autor+" "+t.desc).toLowerCase().includes(q));
+ document.getElementById("grid").innerHTML=lista.map(t=>`
+  <article class="card"><img loading="lazy" src="${t.img}" alt="Textura ${t.nombre} para Projeto Grau 2">
+   <div class="c"><h3>${t.tipo==="moto"?"🏍️":"🧑"} ${t.nombre}</h3><p>${t.desc}<br>Por ${t.autor}</p>
+   <div class="row"><button class="btn" onclick="detalle('${t.id}')">Ver</button>
+   <a class="btn ghost" href="${t.img}" download>⬇</a>
+   <button class="fav ${f.includes(t.id)?"on":""}" onclick="fav('${t.id}')" aria-label="Favorita">★</button></div></div></article>`).join("");
+ document.getElementById("sinResultados").style.display=lista.length?"none":"block";
+ document.getElementById("conteoFav").textContent="★ "+f.length+" textura(s) favorita(s) guardada(s) en este teléfono.";
+}
+function fav(id){let f=favs();f=f.includes(id)?f.filter(x=>x!==id):[...f,id];localStorage.setItem("grau-favs",JSON.stringify(f));pintar()}
+function detalle(id){const t=window.CATALOGO.find(x=>x.id===id);
+ detImg.src=t.img;detNombre.textContent=t.nombre;detDesc.textContent=t.desc;
+ detAutor.textContent="Diseño de "+t.autor+" · "+(t.tipo==="moto"?"Moto":"Personaje");
+ detDescargar.href=t.img;document.getElementById("modalDetalle").classList.add("abierto")}
+function cerrar(id){document.getElementById(id).classList.remove("abierto")}
+document.querySelectorAll(".modal").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)m.classList.remove("abierto")}));
+document.getElementById("listaNovedades").innerHTML=window.NOVEDADES.map(n=>
+ `<article class="paso"><small style="color:#ff7684">${n.fecha}</small><h3 style="margin:6px 0">${n.titulo}</h3><p>${n.texto}</p></article>`).join("");
+function enviarTextura(e){e.preventDefault();
+ const asunto=encodeURIComponent("Textura Grau RD: "+pubNombre.value);
+ const cuerpo=encodeURIComponent(`Nombre: ${pubNombre.value}\nTipo: ${pubTipo.value}\nAutor: ${pubAutor.value}\nDescripción: ${pubDesc.value}\n\nAdjunto la imagen o archivo de mi textura.`);
+ location.href=`mailto:luismiguelmartinezcabrera0@gmail.com?subject=${asunto}&body=${cuerpo}`;return false}
+pintar();
+
+/* ---- Cuenta gratuita (Firebase Auth, plan Spark) ---- */
+let modoAuth="entrar", auth=null;
+try{ firebase.initializeApp(window.FIREBASE_CONFIG); auth=firebase.auth(); }catch(e){}
+function abrirAuth(){document.getElementById("modalAuth").classList.add("abierto")}
+function tabAuth(m){modoAuth=m;
+ tabEntrar.classList.toggle("on",m==="entrar");tabCrear.classList.toggle("on",m==="crear");
+ authNombre.style.display=m==="crear"?"block":"none";
+ authBtn.textContent=m==="crear"?"Crear cuenta y verificar correo":"Entrar";authMsg.textContent=""}
+function msgAuth(t){authMsg.textContent=t}
+async function authSubmit(e){e.preventDefault();
+ if(!auth)return msgAuth("El servicio de cuentas aún no está activado en este dominio.");
+ try{
+  if(modoAuth==="crear"){
+   const c=await auth.createUserWithEmailAndPassword(authCorreo.value.trim(),authClave.value);
+   if(authNombre.value.trim())await c.user.updateProfile({displayName:authNombre.value.trim()});
+   await c.user.sendEmailVerification();
+   msgAuth("✅ Cuenta creada. Revisa tu correo y toca el enlace de verificación.");
+  }else{
+   const c=await auth.signInWithEmailAndPassword(authCorreo.value.trim(),authClave.value);
+   if(!c.user.emailVerified){await c.user.sendEmailVerification();
+    msgAuth("Tu correo aún no está verificado: te reenviamos el enlace. Verifícalo y vuelve a entrar.");}
+   else{msgAuth("✅ Sesión iniciada.");setTimeout(()=>cerrar("modalAuth"),700)}
+  }
+ }catch(err){msgAuth(traducir(err.code))}
+ return false}
+async function recuperar(){if(!auth||!authCorreo.value)return msgAuth("Escribe tu correo primero.");
+ try{await auth.sendPasswordResetEmail(authCorreo.value.trim());msgAuth("Te enviamos un correo para cambiar tu contraseña.")}
+ catch(err){msgAuth(traducir(err.code))}}
+function salir(){if(auth)auth.signOut()}
+function traducir(c){return{
+ "auth/email-already-in-use":"Ese correo ya tiene cuenta. Inicia sesión.",
+ "auth/invalid-credential":"Correo o contraseña incorrectos.",
+ "auth/weak-password":"La contraseña es muy corta (mínimo 6).",
+ "auth/invalid-email":"Ese correo no se ve válido.",
+ "auth/unauthorized-domain":"El inicio de sesión se está activando en este dominio. Inténtalo pronto.",
+ "auth/too-many-requests":"Demasiados intentos. Espera un momento."
+}[c]||"No se pudo completar. Inténtalo de nuevo."}
+if(auth)auth.onAuthStateChanged(u=>{
+ if(u){nombrePerfil.textContent=u.displayName||"Piloto Grau RD";
+  correoPerfil.textContent=u.email+(u.emailVerified?" · correo verificado ✅":" · correo sin verificar");
+  estadoAuth.textContent="Sesión iniciada. Tus favoritas quedan guardadas en este teléfono.";
+  btnAuth.textContent="Mi cuenta";btnSalir.style.display="block"}
+ else{nombrePerfil.textContent="Invitado";correoPerfil.textContent="";
+  estadoAuth.textContent="Sin sesión. Crea tu cuenta gratis para guardar favoritas y publicar diseños.";
+  btnAuth.textContent="Iniciar sesión";btnSalir.style.display="none"}
+});
+</script>
+</body>
+</html>

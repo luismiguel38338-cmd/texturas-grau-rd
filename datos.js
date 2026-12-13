@@ -1,0 +1,22 @@
+// CATÁLOGO — para añadir una textura nueva: copia una línea, cambia los datos
+// y sube la imagen PNG a la carpeta texturas/. La página se actualiza sola.
+window.CATALOGO = [
+ {id:"moto-roja-lm",tipo:"moto",nombre:"Roja LM Produce",autor:"LM Produce",img:"texturas/moto-roja-lm.png",desc:"Diseño rojo de la casa, rayas de velocidad."},
+ {id:"moto-negra-rd",tipo:"moto",nombre:"Negra RD",autor:"LM Produce",img:"texturas/moto-negra-rd.png",desc:"Negro con cuadros y orgullo dominicano."},
+ {id:"moto-fuego",tipo:"moto",nombre:"Fuego Grau",autor:"LM Produce",img:"texturas/moto-fuego.png",desc:"Llamas para caballitos con estilo."},
+ {id:"moto-azul-noche",tipo:"moto",nombre:"Azul Noche",autor:"LM Produce",img:"texturas/moto-azul-noche.png",desc:"Degradado azul eléctrico."},
+ {id:"moto-verde-neon",tipo:"moto",nombre:"Verde Neón",autor:"LM Produce",img:"texturas/moto-verde-neon.png",desc:"Verde neón que se ve de lejos."},
+ {id:"moto-dorada",tipo:"moto",nombre:"Dorada Real",autor:"LM Produce",img:"texturas/moto-dorada.png",desc:"Dorado con estrellas, nivel rey."},
+ {id:"moto-blanca-roja",tipo:"moto",nombre:"Blanca y Roja",autor:"LM Produce",img:"texturas/moto-blanca-roja.png",desc:"Clásica blanca con rayas rojas."},
+ {id:"moto-morado",tipo:"moto",nombre:"Morado Urbano",autor:"LM Produce",img:"texturas/moto-morado.png",desc:"Morado urbano dominicano."},
+ {id:"pers-rojo-lm",tipo:"personaje",nombre:"Camiseta Roja LM",autor:"LM Produce",img:"texturas/pers-rojo-lm.png",desc:"Ropa roja LM Produce para tu personaje."},
+ {id:"pers-negro-rd",tipo:"personaje",nombre:"Negro RD",autor:"LM Produce",img:"texturas/pers-negro-rd.png",desc:"Conjunto negro con detalle RD."},
+ {id:"pers-fuego",tipo:"personaje",nombre:"Fuego Urbano",autor:"LM Produce",img:"texturas/pers-fuego.png",desc:"Ropa de llamas para el piloto."},
+ {id:"pers-azul",tipo:"personaje",nombre:"Azul Caribe",autor:"LM Produce",img:"texturas/pers-azul.png",desc:"Azul caribe degradado."},
+ {id:"pers-dorado",tipo:"personaje",nombre:"Dorado Estrella",autor:"LM Produce",img:"texturas/pers-dorado.png",desc:"Dorado con estrellas."},
+ {id:"pers-verde",tipo:"personaje",nombre:"Verde Campo",autor:"LM Produce",img:"texturas/pers-verde.png",desc:"Verde fresco estilo campo RD."}
+];
+window.NOVEDADES = [
+ {fecha:"2026-12-13",titulo:"Abre Texturas Grau RD",texto:"Nueva casa dominicana de texturas para Projeto Grau 2: motos, personajes y diseños de la comunidad, actualizados por LM Produce."},
+ {fecha:"2026-12-13",titulo:"Cómo personalizar sin riesgo",texto:"Usa solo las texturas y archivos que el propio juego permite importar (.pg2moto y .pg2personagem). Así tu cuenta queda segura."}
+];
