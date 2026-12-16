@@ -14,9 +14,12 @@ window.CATALOGO = [
  {id:"pers-fuego",tipo:"personaje",nombre:"Fuego Urbano",autor:"LM Produce",img:"texturas/pers-fuego.png",desc:"Ropa de llamas para el piloto."},
  {id:"pers-azul",tipo:"personaje",nombre:"Azul Caribe",autor:"LM Produce",img:"texturas/pers-azul.png",desc:"Azul caribe degradado."},
  {id:"pers-dorado",tipo:"personaje",nombre:"Dorado Estrella",autor:"LM Produce",img:"texturas/pers-dorado.png",desc:"Dorado con estrellas."},
- {id:"pers-verde",tipo:"personaje",nombre:"Verde Campo",autor:"LM Produce",img:"texturas/pers-verde.png",desc:"Verde fresco estilo campo RD."}
+ {id:"pers-verde",tipo:"personaje",nombre:"Verde Campo",autor:"LM Produce",img:"texturas/pers-verde.png",desc:"Verde fresco estilo campo RD."},
+ {id:"moto-atardecer-caribe",tipo:"moto",nombre:"Atardecer Caribe",autor:"LM Produce",img:"texturas/moto-atardecer-caribe.png",desc:"Atardecer caribeño naranja y morado con sol y olas, nuevo 2026-12-16."},
+ {id:"pers-turquesa-ola",tipo:"personaje",nombre:"Turquesa Ola RD",autor:"LM Produce",img:"texturas/pers-turquesa-ola.png",desc:"Olas turquesa con banda roja RD para tu personaje, nuevo 2026-12-16."}
 ];
 window.NOVEDADES = [
+ {fecha:"2026-12-16",titulo:"2 texturas nuevas: Atardecer Caribe y Turquesa Ola RD",texto:"Nueva textura de moto Atardecer Caribe y de personaje Turquesa Ola RD, diseños originales LM Produce añadidos al catálogo."},
  {fecha:"2026-12-13",titulo:"Abre Texturas Grau RD",texto:"Nueva casa dominicana de texturas para Projeto Grau 2: motos, personajes y diseños de la comunidad, actualizados por LM Produce."},
  {fecha:"2026-12-13",titulo:"Cómo personalizar sin riesgo",texto:"Usa solo las texturas y archivos que el propio juego permite importar (.pg2moto y .pg2personagem). Así tu cuenta queda segura."}
 ];
