@@ -18,9 +18,12 @@ window.CATALOGO = [
  {id:"moto-atardecer-caribe",tipo:"moto",nombre:"Atardecer Caribe",autor:"LM Produce",img:"texturas/moto-atardecer-caribe.png",desc:"Atardecer caribeño naranja y morado con sol y olas, nuevo 2026-12-16."},
  {id:"pers-turquesa-ola",tipo:"personaje",nombre:"Turquesa Ola RD",autor:"LM Produce",img:"texturas/pers-turquesa-ola.png",desc:"Olas turquesa con banda roja RD para tu personaje, nuevo 2026-12-16."},
  {id:"moto-dembow-neon",tipo:"moto",nombre:"Dembow Neón",autor:"LM Produce",img:"texturas/moto-dembow-neon.png",desc:"Ondas de sonido neón sobre negro, estilo dembow dominicano, nuevo 2026-12-19."},
- {id:"pers-tricolor-rd",tipo:"personaje",nombre:"Tricolor RD",autor:"LM Produce",img:"texturas/pers-tricolor-rd.png",desc:"Franjas diagonales rojo, blanco y azul con estrella dorada para tu personaje, nuevo 2026-12-19."}
+ {id:"pers-tricolor-rd",tipo:"personaje",nombre:"Tricolor RD",autor:"LM Produce",img:"texturas/pers-tricolor-rd.png",desc:"Franjas diagonales rojo, blanco y azul con estrella dorada para tu personaje, nuevo 2026-12-19."},
+ {id:"moto-mango-neon",tipo:"moto",nombre:"Mango Neón",autor:"LM Produce",img:"texturas/moto-mango-neon.png",desc:"Mangos dominicanos sobre degradado verde, amarillo y naranja, nuevo 2026-12-22."},
+ {id:"pers-carnaval-rd",tipo:"personaje",nombre:"Carnaval RD",autor:"LM Produce",img:"texturas/pers-carnaval-rd.png",desc:"Confeti y serpentinas de carnaval dominicano sobre azul noche para tu personaje, nuevo 2026-12-22."}
 ];
 window.NOVEDADES = [
+ {fecha:"2026-12-22",titulo:"2 texturas nuevas: Mango Neón y Carnaval RD",texto:"Nueva textura de moto Mango Neón y de personaje Carnaval RD, diseños originales LM Produce añadidos al catálogo."},
  {fecha:"2026-12-19",titulo:"2 texturas nuevas: Dembow Neón y Tricolor RD",texto:"Nueva textura de moto Dembow Neón y de personaje Tricolor RD, diseños originales LM Produce añadidos al catálogo."},
  {fecha:"2026-12-16",titulo:"2 texturas nuevas: Atardecer Caribe y Turquesa Ola RD",texto:"Nueva textura de moto Atardecer Caribe y de personaje Turquesa Ola RD, diseños originales LM Produce añadidos al catálogo."},
  {fecha:"2026-12-13",titulo:"Abre Texturas Grau RD",texto:"Nueva casa dominicana de texturas para Projeto Grau 2: motos, personajes y diseños de la comunidad, actualizados por LM Produce."},
